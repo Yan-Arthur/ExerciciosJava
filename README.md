@@ -46,7 +46,7 @@ estudantes, professores, e local onde será realizado</h3>
 
 <h2 id="routes">🔎 *Exemplo de uso*</h2>
 
-```json
+```
 +---------------------------------------------+
 |                 PROFESSOR                   |
 +---------------------------------------------+
